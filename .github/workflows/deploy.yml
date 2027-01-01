@@ -13,6 +13,9 @@ jobs:
     - name: 🚚 Get latest code
       uses: actions/checkout@v4
 
+    - name: 🧹 Treure fitxers interns de git
+      run: rm -rf .git .github
+
     - name: 📂 Sync files
       uses: wlixcc/SFTP-Deploy-Action@v1.2.4
       with:

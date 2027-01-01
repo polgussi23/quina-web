@@ -1,5 +1,8 @@
 RewriteEngine On
 
+# 0. Bloquejar l'accés als fitxers interns de git
+RewriteRule ^\.git - [F,L]
+
 # Redirigir coming_soon.html a la pàgina principal
 RewriteRule ^coming_soon\.html$ / [R=302,L]
 
